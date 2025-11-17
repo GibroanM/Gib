@@ -1,0 +1,210 @@
+body{
+
+    /* background:linear-gradient(to bottom,white,blue 80%,#000 100% ); */
+    /* background: url(../IMG/buliding01.jpeg) ; */
+    background-size:cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0px;
+    font-family: Segoe UI, SegoeUI, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+.num1{
+    background-color: rgba(255, 255, 255, 0.471);
+    padding: 10px;
+    display:flex;  
+    justify-content: space-between; 
+    /* position: fixed; */
+    z-index:100% ;
+    background: linear-gradient(to right, #e5e5e5, aqua 80% );
+    margin-right: 30px;
+}
+.num1 nav{
+    padding: 10px;
+    gap: 30px;
+    margin-right: 63%;
+   
+    /* justify-content: space-between; */
+}
+.num1 nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+    padding: 10px;
+}
+header{
+    position:sticky;
+    width: 100%;
+    top:0;
+    z-index: 100%;
+}
+main{
+    
+    min-height: 100vh;
+    margin: 20px;
+
+}
+.intro{
+    background: linear-gradient(to right, #e5e5e5, aqua 100% );
+    margin: 0px;
+    border-radius: 15px;
+    gap: 90%;
+}
+.intro h1{
+    text-align: center;
+    font-size: xxx-large;
+}
+.intro p{
+    text-align: center;
+}
+.highlight{
+    color: blue;
+    font-size: larger;
+}
+button{
+    border-radius: 10px;
+    padding: 5px;
+    margin: 5px;
+    text-align: none;
+    background-color:rgb(6, 4, 81);
+    border: none;
+    color: white;
+}
+.but{
+    border-radius: 10px;
+    padding: 5px;
+    margin: 5px;
+    text-align: none;
+    background-color:rgb(95, 91, 216);
+    border: none;
+    color: white;
+    height: 20px;
+    display: flow-root;
+    margin-right: 1%;
+}
+.but a{
+   text-decoration: none;
+   color: black;
+   justify-content: space-between;
+}
+button:hover{
+    
+    background-color: rgb(45, 39, 225);
+}
+
+footer{
+    background-color: rgb(219, 214, 214);
+    text-align: center;
+    padding: 5px;
+    margin: auto;
+}
+.blck{
+    background-color: black;
+    color: whitesmoke;
+}
+.sub{
+    text-align: center;
+}
+h2{
+    text-align: center;
+    font-size:xx-large;
+}
+.point1, h3{
+    text-align: center;
+}
+.sec1 .IP1{
+    min-width: 20%;
+    max-width: 20%;
+    width: 20%;
+    border-color: black;
+    background: linear-gradient(to right, #e5e5e5, aqua 100% );
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 10px 10px 10px #9aacc1;
+}
+.sec1 b span{
+    text-align: center;
+    /* text-align: is not working */
+}
+.sec1 .IP2{
+    width: 20%;
+    border-color: black;
+    background: linear-gradient(to right, #e5e5e5, aqua 100% );
+    /* background-color: aqua; */
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 10px 10px 10px #9aacc1;
+}
+.sec1 .IP3{
+    width: 20%;
+    border-color: black;
+    background: linear-gradient(to right, #e5e5e5, aqua 100% );
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 10px 10px 10px #9aacc1;
+}
+.sec1{
+    gap: 15px;
+    display: flex;
+    margin-left: 20%;
+
+}
+.sec2 .DS1{
+    width: 20%;
+    border-color: black;
+    background: linear-gradient(to right, #e5e5e5, aqua 100% );
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 10px 10px 10px #9aacc1;
+}
+.sec2 .DS2{
+    width: 20%;
+    border-color: black;
+    background: linear-gradient(to right, #e5e5e5, aqua 100% );
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 10px 10px 10px #9aacc1;
+}
+.sec2 .DS3{
+    width: 20%;
+    border-color: black;
+    background: linear-gradient(to right, #e5e5e5, aqua 100% );
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 10px 10px 10px #9aacc1;
+}
+.sec2{
+    gap: 15px;
+    display: flex;
+    margin-left: 20%;
+}
+
+.sec3 .BC1{
+    width: 20%;
+    border-color: black;
+    background: linear-gradient(to right, #e5e5e5, aqua 100% );
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 10px 10px 10px #9aacc1;
+}
+.sec3 .BC2{
+    width: 20%;
+    border-color: black;
+    background: linear-gradient(to right, #e5e5e5, aqua 100% );
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 10px 10px 10px #9aacc1;
+}
+.sec3 .BC3{
+    width: 20%;
+    border-color: black;
+    background: linear-gradient(to right, #e5e5e5, aqua 100% );
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 10px 10px 10px #9aacc1;
+}
+.sec3{
+    gap: 15px;
+    display: flex;
+    margin-left: 20%;
+}
